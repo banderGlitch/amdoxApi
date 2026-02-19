@@ -1,0 +1,19 @@
+# Phase 0 dependencies (pre-trained text + voice + face emotion)
+# Install: pip install -r requirements-phase0.txt
+
+transformers>=4.36.0
+torch>=2.0.0
+accelerate
+librosa
+numpy
+tensorflow
+soundfile
+sounddevice
+speechbrain
+deepface
+opencv-python
+flask
+flask-cors
+python-dotenv
+requests
+scipy
